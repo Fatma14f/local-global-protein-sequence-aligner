@@ -20,9 +20,8 @@ pip install biopython numpy
 
 ## Technical Requirements
 
-- Python 3.6 or higher
+- Python
 - Biopython
-- NumPy
 
 ## Usage
 
